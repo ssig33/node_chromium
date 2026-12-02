@@ -1,3 +1,5 @@
-FROM node:24-bookworm
+FROM node:26-trixie
 
-RUN apt update && apt install -y chromium chromium-driver fonts-vlgothic && apt clean && rm -rf /var/lib/apt/lists/*
+RUN apt-get update \
+  && apt-get install -y chromium chromium-driver fonts-vlgothic \
+  && rm -rf /var/lib/apt/lists/*
